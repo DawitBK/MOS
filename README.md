@@ -50,7 +50,7 @@ MOS/
 ├── README.md               this file
 ├── READING-GUIDE.md        the order to read everything in (+ .html)
 ├── PROGRESS.md             status, phases and the session log
-├── CLAUDE.md               working rules for AI-assisted sessions
+├── CLAUDE.md               working rules (kept on the author's machine, not in this repository)
 └── docs/
     ├── 1-overview/         the master plan: everything on one page
     ├── 2-requirements/     what the system must do; who does what, step by step
